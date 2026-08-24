@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "VME-TB21")(type "KiCad")(uri "${KIPRJMOD}/VME-TB21.pretty")(options "")(descr ""))
+)
